@@ -1,0 +1,45 @@
+{
+  "sponsors": [
+    {
+      "id": "sp01",
+      "name": "Oceanário de Lisboa",
+      "category": "Ouro",
+      "animal": "Lontra-marinha",
+      "donationDate": "2026-01-15"
+    },
+    {
+      "id": "sp02",
+      "name": "Fundação Gulbenkian",
+      "category": "Prata",
+      "animal": "Lince-ibérico",
+      "donationDate": "2026-02-10"
+    },
+    {
+      "id": "sp03",
+      "name": "Associação Biológica Sintra",
+      "category": "Bronze",
+      "animal": "Lobo-ibérico",
+      "donationDate": "2026-03-01"
+    }
+  ],
+  "experts": [
+    {
+      "id": "exp01",
+      "name": "Dra. Maria Joao Valente",
+      "institution": "Universidade do Algarve / ICNF",
+      "role": "Bióloga e Investigadora",
+      "specialty": "Mamíferos Ibéricos",
+      "curatedSpecies": "Lince-ibérico, Lobo-ibérico",
+      "registrationDate": "2026-01-10"
+    },
+    {
+      "id": "exp02",
+      "name": "Prof. Dr. Carlos Almaça",
+      "institution": "Museu Nacional de História Natural",
+      "role": "Curador Científico",
+      "specialty": "Ornitologia",
+      "curatedSpecies": "Águia-imperial-ibérica",
+      "registrationDate": "2026-01-20"
+    }
+  ]
+}
